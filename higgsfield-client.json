@@ -1,0 +1,15 @@
+{
+  "client_id": "https://primeworld64.github.io/media-hq-identity/higgsfield-client.json",
+  "client_name": "Media HQ Avatar Studio",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "redirect_uris": [
+    "http://127.0.0.1:46319/higgsfield/callback"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
